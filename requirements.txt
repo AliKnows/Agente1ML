@@ -1,0 +1,11 @@
+# Versiones fijadas y probadas para PyTorch 2.4.1
+torch==2.5.1
+transformers==4.53.1
+accelerate==1.8.1
+huggingface_hub==0.33.0
+
+# Herramientas de RAG fijadas
+langchain==0.3.7
+langchain-community==0.3.7
+chromadb==0.5.15
+sentence-transformers==3.2.1
