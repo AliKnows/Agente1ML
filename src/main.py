@@ -12,14 +12,8 @@ print("CUDA disponible:", torch.cuda.is_available())
 
 if torch.cuda.is_available():
     print("GPU:", torch.cuda.get_device_name(0))
-
-print("\n" + "=" * 50)
 print("INICIALIZANDO MOTOR DE INFERENCIA")
-print("=" * 50)
-
 model_id = "Qwen/Qwen2.5-1.5B-Instruct"
-print(f"Cargando {model_id} optimizado para 5GB VRAM...")
-
 
 pipe = pipeline(
     "text-generation",
